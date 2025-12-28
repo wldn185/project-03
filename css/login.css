@@ -1,0 +1,36 @@
+@charset "utf-8";
+main{
+  padding-top:100px;
+  width:96%; margin: 0 auto;
+}
+.login_form h2{display: none}
+
+/* 아이디,비번찾기, 회원가입 서식 */
+.searegi{
+  display: flex; justify-content: center;
+  text-align: center; padding: 0px 20px; margin-top: 40px;
+  }
+.searegi > a{
+  display: block; width: 33%; font-size: 14px; color: #727272;
+  border-right: 2px solid #ccc;
+}
+.searegi a:last-child{border: none;}
+
+/* 간편로그인 서식 */
+.sns_login{padding:0 0 30px 0}
+.sns_login h3{font-size:var(--f_16); font-weight:var(--f_b); text-align:center;}
+.sns_login h3::before{
+  display:block;
+  content:"";
+  width:35%; height:1px; background:#333;
+  margin-left: 2%; transform: translateY(10px)
+}
+.sns_login h3::after{
+  display:block;
+  content:"";
+  width:35%; height:1px; background:#333;
+  margin-left: 2%; transform: translate(175%, -10px)
+}
+.links{display: flex; justify-content: center;}
+.links img{width: 50px; margin: 10px;}
+.links a:last-child img{width: 60px; transform: translate(-8px, -9px);}

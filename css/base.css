@@ -1,0 +1,64 @@
+@charset "utf-8";
+
+/* 나눔고딕 */
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic&display=swap');
+
+:root{
+  /* 컬러 */
+  --c_main1: #F9EAC6;
+  --c_main2: #708D81;
+  --c_sub1: #333;
+  --c_sub2: #f8f8f8;
+  --c_sub3: #f2f2f2;
+
+  /* 폰트 */
+  --f_11: 11px;
+  --f_12: 12px;
+  --f_14: 14px;
+  --f_16: 16px;
+  --f_18: 18px;
+  --f_20: 20px;
+  --f_22: 22px;
+  --f_24: 24px;
+  --f_26: 26px;
+
+  --f_b: bold;
+}
+
+html{
+  font-family: "Nanum Gothic", sans-serif;
+  font-size: var(--f_12);
+  color: var(--c_sub1);
+}
+
+li{
+  list-style-type: none;
+}
+
+a{
+  color: var(--c_sub1);
+  text-decoration: none;
+}
+
+/* 뒤로가기 서식 */
+.back{display: flex; position: relative;}
+.back a{font-size:var(--f_20); font-weight:var(--f_b)}
+.back h2{font-size:var(--f_18); position:absolute; left:50%; transform:translateX(-50%);font-weight:var(--f_b)}
+
+/* 폼태그 서식 */
+form p{margin: 20px 0}
+form legend{display: none}
+input[type=text], input[type=password], input[type=email]{background-color:var(--c_sub3) !important; border: none !important; height: 32px; margin: 4px 0;}
+form label{font-size:var(--f_16); margin: 2px 0;}
+/* label:focus{outline: none !important;} */
+.la_check{font-size: var(--f_12); font-weight: normal;}
+
+/* 폼 버튼 서식 */
+.btn100{width: 100%; margin: 4px 0;}
+/* .btn:hover {
+  color: var(--bs-btn-hover-color);
+  background-color: var(--bs-btn-hover-bg);
+  border-color: var(--bs-btn-hover-border-color); 
+} */
+.submit{background-color: var(--c_main2); color: var(--c_sub2);}
+.cancle{background-color: #e0e0e0}
